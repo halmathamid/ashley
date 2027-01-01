@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ڕێگای چیا</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+
+    <div id="loader" class="panel">
+      <p class="eyebrow">ڕێگای چیا</p>
+      <h1>ئامادەکردنی ڕێگا</h1>
+      <p id="loader-text">دارستان و شاخ بار دەکرێن…</p>
+    </div>
+
+    <div id="menu" class="panel hidden">
+      <p class="eyebrow">یاری سەیارە</p>
+      <h1>ڕێگای چیا</h1>
+      <p class="lead">کوپەیەکی زیوی لە ڕێگایەکی ڕاستەقینەدا، لە نێوان دارستان و شاخ، لە کاتی زێڕیندا.</p>
+      <ul class="features">
+        <li>ڕەنگدانەوە</li>
+        <li>تەمی قەبارەیی</li>
+        <li>تێکستەری PBR</li>
+        <li>سێبەری نەرم</li>
+        <li>کاتی زێڕین</li>
+        <li>دار بە کۆمەڵ</li>
+      </ul>
+      <div class="controls-help">
+        <span>↑ یان W خێراکردن</span>
+        <span>↓ یان S وەستان</span>
+        <span>← → چەپ و ڕاست</span>
+        <span>H یان Space هۆڕن</span>
+      </div>
+      <button id="start" type="button">دەست پێ بکە</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div>
+          <small>خێرایی</small>
+          <strong id="speed">0</strong>
+          <span>کم/ک</span>
+        </div>
+        <div>
+          <small>دووری</small>
+          <strong id="distance">0.0</strong>
+          <span>کم</span>
+        </div>
+      </div>
+      <p id="hint" class="hint">هۆڕن لێبدە تا سەیارەی پێشەوە ڕێگات بۆ بکاتەوە</p>
+      <div id="incident" class="incident hidden">
+        <strong>پێکدادان</strong>
+        <p>شۆفێرەکان هاتنە خوارەوە و تەماشای سەیارەکان دەکەن.</p>
+        <button id="continue" type="button">بەردەوام بە</button>
+      </div>
+      <div class="touch" id="touch">
+        <div class="touch-row">
+          <button type="button" data-hold="left">چەپ</button>
+          <button type="button" data-hold="right">ڕاست</button>
+        </div>
+        <div class="touch-row">
+          <button type="button" data-hold="brake">ستۆپ</button>
+          <button type="button" data-hold="horn">هۆڕن</button>
+          <button type="button" data-hold="accel">خێرا</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

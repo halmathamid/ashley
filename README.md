@@ -2,6 +2,8 @@
 
 A small Rust library that **creates parameterized SQL** with a fluent builder API.
 
+The browser driving game **ڕێگای چیا** lives in [`car-game/`](car-game/). From that folder run `npm install` and `npm run dev`.
+
 Supports `SELECT`, `INSERT`, `UPDATE`, and `DELETE` with PostgreSQL-style `$1`, `$2`, … placeholders.
 
 ## Quick start
