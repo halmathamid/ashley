@@ -1,2 +1,4 @@
 /target/
 Cargo.lock
+car-game/node_modules/
+car-game/dist/
